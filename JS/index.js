@@ -11,7 +11,7 @@
     if (hasRedirected) return;
 
     hasRedirected = true;
-    window.location.href = './accueil.html';
+    window.location.href = './home.html';
   };
 
   const finish = () => {
